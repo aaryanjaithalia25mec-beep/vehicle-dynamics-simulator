@@ -4,6 +4,16 @@ A Python simulator for a car's **straight-line performance**: 0–100 km/h, quar
 
 The main example is the **Toyota GR86 (6-speed manual)**, built from Toyota's published specifications and checked against official and independently measured performance.
 
+## 🌐 Try it in your browser
+
+**Live app: _link coming soon_**: pick a car, change its mass, power, gearing or tyres, and see the result instantly against the stock car.
+
+![Web app](images/web_app.png)
+
+*Above: adding 30 % torque to the GR86 cuts 0–100 km/h by 0.72 s, but 0–60 km/h by only 0.03 s, because the car is already wheelspin-limited in first gear.*
+
+Run it locally with `streamlit run app.py`.
+
 ![GR86 acceleration run](images/toyota_gr86_6mt_run.png)
 
 ## Features
@@ -17,7 +27,8 @@ The main example is the **Toyota GR86 (6-speed manual)**, built from Toyota's pu
 - Results: 0–60, 0–100, 0–160 km/h, 80–120 km/h, quarter mile ET and trap speed, top speed
 - Tractive effort diagram, optimal shift points, multi-car comparison
 - **Parameter sweeps**: see how final drive, mass, grip, shift rpm etc. change 0–100 time
-- 11 unit tests, including checks against Newton's second law and force-balance top speed
+- **Interactive web app** (Streamlit + Plotly) with stock-vs-modified comparison and live parameter sweeps
+- 15 tests, including checks against Newton's second law and force-balance top speed
 
 ## Quick start
 
@@ -110,6 +121,7 @@ vehicle-dynamics-simulator/
 ├── cars/               # vehicle definition files (JSON)
 ├── tests/
 ├── images/             # plots used in this README
+├── app.py              # Streamlit web app
 └── main.py             # command-line interface
 ```
 
