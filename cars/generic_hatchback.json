@@ -1,0 +1,29 @@
+{
+  "name": "Generic 1.2L hatchback (5MT)",
+  "notes": "Illustrative values typical of a small Indian-market petrol hatchback. Not a specific model.",
+  "mass_kg": 900,
+  "driver_kg": 75,
+  "drag_coefficient": 0.32,
+  "frontal_area_m2": 2.1,
+  "rolling_resistance": 0.013,
+  "wheel_radius_m": 0.29,
+  "drivetrain": "FWD",
+  "front_weight_fraction": 0.62,
+  "wheelbase_m": 2.45,
+  "cg_height_m": 0.55,
+  "tyre_mu": 0.9,
+  "drivetrain_efficiency": 0.92,
+  "engine_inertia_kgm2": 0.08,
+  "wheel_inertia_kgm2": 0.6,
+  "idle_rpm": 800,
+  "launch_rpm": 3000,
+  "redline_rpm": 6200,
+  "shift_rpm": 6000,
+  "shift_time_s": 0.4,
+  "gear_ratios": [3.545, 1.904, 1.233, 0.911, 0.725],
+  "final_drive": 4.11,
+  "torque_curve": {
+    "rpm":    [1000, 2000, 3000, 4000, 4400, 5000, 6000, 6200],
+    "torque": [  80,   98,  108,  113,  113,  110,  100,   95]
+  }
+}

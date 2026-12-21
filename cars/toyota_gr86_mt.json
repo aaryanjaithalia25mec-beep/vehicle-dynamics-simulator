@@ -1,0 +1,64 @@
+{
+  "name": "Toyota GR86 (6MT)",
+  "notes": "Gear ratios, final drive, peak torque/power, mass and performance figures from Toyota UK GR86 tech spec and Toyota USA specs. Torque curve shape approximated from published peak values (250 Nm @ 3700 rpm, 172 kW @ 7000 rpm). Frontal area, inertias, CG height and tyre grip are engineering estimates.",
+  "mass_kg": 1275,
+  "driver_kg": 75,
+  "drag_coefficient": 0.28,
+  "frontal_area_m2": 1.97,
+  "rolling_resistance": 0.012,
+  "wheel_radius_m": 0.3146,
+  "drivetrain": "RWD",
+  "front_weight_fraction": 0.53,
+  "wheelbase_m": 2.575,
+  "cg_height_m": 0.46,
+  "tyre_mu": 1.1,
+  "drivetrain_efficiency": 0.9,
+  "engine_inertia_kgm2": 0.08,
+  "wheel_inertia_kgm2": 1.0,
+  "idle_rpm": 800,
+  "launch_rpm": 4000,
+  "redline_rpm": 7400,
+  "shift_rpm": 7300,
+  "shift_time_s": 0.25,
+  "gear_ratios": [
+    3.626,
+    2.189,
+    1.541,
+    1.213,
+    1.0,
+    0.767
+  ],
+  "final_drive": 4.1,
+  "torque_curve": {
+    "rpm": [
+      1000,
+      2000,
+      3000,
+      3700,
+      4500,
+      5500,
+      6400,
+      7000,
+      7400
+    ],
+    "torque": [
+      150,
+      195,
+      235,
+      250,
+      248,
+      246,
+      243,
+      235,
+      220
+    ]
+  },
+  "reference": {
+    "zero_to_100_s": 6.3,
+    "top_speed_kmh": 226,
+    "source": "Toyota UK GR86 technical specification (6MT)",
+    "car_and_driver_0_60mph_s": 5.4,
+    "car_and_driver_quarter_mile_s": 13.9,
+    "car_and_driver_trap_kmh": 163
+  }
+}
